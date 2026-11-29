@@ -87,18 +87,6 @@
       ]
     },
     {
-      "id": "icv-api",
-      "name": "ICV API",
-      "base_name": "icv-api",
-      "current": "https://icv-api.vercel.app",
-      "candidates": [
-        "https://icv-api.vercel.app"
-      ],
-      "match_any": [
-        "icv-api"
-      ]
-    },
-    {
       "id": "toastflix",
       "name": "ToastFlix",
       "base_name": "toastflix",
