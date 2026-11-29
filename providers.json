@@ -39,18 +39,6 @@
       ]
     },
     {
-      "id": "streamingunity",
-      "name": "StreamingUnity",
-      "base_name": "streamingunity",
-      "current": "https://streamingunity.day",
-      "candidates": [
-        "https://streamingunity.day"
-      ],
-      "match_any": [
-        "streamingunity"
-      ]
-    },
-    {
       "id": "cb01one",
       "name": "CB01One",
       "base_name": "cb01one",
