@@ -4,9 +4,9 @@
       "id": "guardaseriex-lol",
       "name": "GuardaSerie (dominio alternativo)",
       "base_name": "guardaseriex",
-      "current": "https://guardaseriex.help",
+      "current": "https://guardaseriex.bid",
       "candidates": [
-        "https://guardaseriex.help"
+        "https://guardaseriex.bid"
       ],
       "match_any": [
         "guardaseriex"
@@ -16,9 +16,9 @@
       "id": "guardaserie",
       "name": "GuardaSerie",
       "base_name": "guardaserie",
-      "current": "https://guardaseriex.help",
+      "current": "https://guardaseriex.bid",
       "candidates": [
-        "https://guardaseriex.help"
+        "https://guardaseriex.bid"
       ],
       "match_any": [
         "guardaseriex",
