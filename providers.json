@@ -42,9 +42,9 @@
       "id": "cb01one",
       "name": "CB01One",
       "base_name": "cb01one",
-      "current": "https://cb01one.download",
+      "current": "https://cb01one.site",
       "candidates": [
-        "https://cb01one.download"
+        "https://cb01one.site"
       ],
       "match_any": [
         "cb01one"
