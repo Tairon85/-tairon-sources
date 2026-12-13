@@ -29,25 +29,27 @@
       "id": "filmsenzalimiti",
       "name": "FilmSenzaLimiti",
       "base_name": "filmsenzalimiti",
-      "current": "https://filmsenzalimiti.study",
+      "current": "https://filmsenzalimit.uno",
       "candidates": [
-        "https://filmsenzalimiti.study"
+        "https://filmsenzalimit.uno"
       ],
       "match_any": [
         "filmsenzalimiti",
-        "film senza limiti"
+        "film senza limiti",
+        "filmsenzalimit"
       ]
     },
     {
       "id": "cb01one",
       "name": "CB01One",
       "base_name": "cb01one",
-      "current": "https://cb01one.site",
+      "current": "https://cb001.one",
       "candidates": [
-        "https://cb01one.site"
+        "https://cb001.one"
       ],
       "match_any": [
-        "cb01one"
+        "cb01one",
+        "cb001"
       ]
     },
     {
