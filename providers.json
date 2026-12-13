@@ -99,18 +99,6 @@
       "match_any": [
         "toastflix"
       ]
-    },
-    {
-      "id": "i5hs",
-      "name": "i5hs",
-      "base_name": "i5hs",
-      "current": "https://i5hs.k9vo.com",
-      "candidates": [
-        "https://i5hs.k9vo.com"
-      ],
-      "match_any": [
-        "i5hs"
-      ]
     }
   ]
 }
