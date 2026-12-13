@@ -2,6 +2,9 @@ name: Update Tairon Sources
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [providers.json]
   schedule:
     - cron: "17 */6 * * *"
 
