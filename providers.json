@@ -1,6 +1,19 @@
 {
   "providers": [
     {
+      "id": "casacinema",
+      "name": "Casa Cinema",
+      "base_name": "casacinema",
+      "current": "https://casa-cinema.icu",
+      "candidates": [
+        "https://casa-cinema.icu"
+      ],
+      "match_any": [
+        "casacinema",
+        "casa-cinema"
+      ]
+    },
+    {
       "id": "guardaseriex-lol",
       "name": "GuardaSerie (dominio alternativo)",
       "base_name": "guardaseriex",
