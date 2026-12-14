@@ -4,9 +4,9 @@
       "id": "casacinema",
       "name": "Casa Cinema",
       "base_name": "casacinema",
-      "current": "https://casa-cinema.icu",
+      "current": "https://casa-cinema.work",
       "candidates": [
-        "https://casa-cinema.icu"
+        "https://casa-cinema.work"
       ],
       "match_any": [
         "casacinema",
