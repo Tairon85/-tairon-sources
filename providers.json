@@ -14,31 +14,6 @@
       ]
     },
     {
-      "id": "guardaseriex-lol",
-      "name": "GuardaSerie (dominio alternativo)",
-      "base_name": "guardaseriex",
-      "current": "https://guardaseriex.blog",
-      "candidates": [
-        "https://guardaseriex.blog"
-      ],
-      "match_any": [
-        "guardaseriex"
-      ]
-    },
-    {
-      "id": "guardaserie",
-      "name": "GuardaSerie",
-      "base_name": "guardaserie",
-      "current": "https://guardaseriex.blog",
-      "candidates": [
-        "https://guardaseriex.blog"
-      ],
-      "match_any": [
-        "guardaseriex",
-        "guardaserie"
-      ]
-    },
-    {
       "id": "filmsenzalimiti",
       "name": "FilmSenzaLimiti",
       "base_name": "filmsenzalimiti",
