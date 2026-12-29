@@ -68,9 +68,9 @@
       "id": "streamingcommunityz",
       "name": "StreamingCommunityZ",
       "base_name": "streamingcommunityz",
-      "current": "https://streamingcommunityz.charity",
+      "current": "https://streamingcommunityz.services",
       "candidates": [
-        "https://streamingcommunityz.charity"
+        "https://streamingcommunityz.services"
       ],
       "match_any": [
         "streamingcommunityz"
